@@ -39,6 +39,7 @@ jobs:
 
       - name: Display Report
         run: cat trivy-report.json
+      
 
       - uses: actions/upload-artifact@v4
         with:
